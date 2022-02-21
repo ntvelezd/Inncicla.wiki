@@ -7,3 +7,15 @@ El Sistema a desarrollar es un aplicativo llamado Inncicla, que permita a los ha
 
 "en esta sección se agregará más adelante el Mockup con el producto mínimo viable"
 
+# Requisitos funcionales:
+RF01 El sistema debe permitir a los usuarios registrarse, ingresando los datos requeridos.
+RF02 El sistema debe preguntar al usuario si tiene alguna discapacidad mental y si acepta compartir información al respecto.
+RF03 El sistema debe permitir a los usuarios registrados ingresar al sistema.
+RF04 Si el usuario que ingresó  tiene una discapacidad, el sistema debe presentarle la vista para discapacitados.
+RF05 Si el usuario que ingresó no tiene discapacidad, el sistema debe presentarle la vista para no discapacitados.
+RF06 El sistema debe permitir al usuario ver y editar su información.
+RF07 El sistema debe permitir al usuario ver y editar la información de su contacto de emergencia.
+RF08 El sistema debe mostrar un mapa con las estaciones de bicicletas de Encicla.
+RF09 El sistema debe mostrar en el mapa la ruta hasta la estación que se ponga como destino.
+RF10 El sistema debe mostrar una notificación en la pantalla de inicio del usuario con información relevante en caso de un accidente.
+
