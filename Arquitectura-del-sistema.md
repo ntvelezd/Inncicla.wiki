@@ -1,4 +1,4 @@
-### DOCUMENTO DE ARQUITECTURA
+# DOCUMENTO DE ARQUITECTURA
 
 Inncicla
 
@@ -7,7 +7,7 @@ El Sistema a desarrollar es un aplicativo llamado Inncicla, que permita a los ha
 
 "en esta sección se agregará más adelante el Mockup con el producto mínimo viable"
 
-# Requisitos funcionales:
+### Requisitos funcionales:
 - RF01 El sistema debe permitir a los usuarios registrarse, ingresando los datos requeridos.
 - RF02 El sistema debe preguntar al usuario si tiene alguna discapacidad mental y si acepta compartir información al respecto.
 - RF03 El sistema debe permitir a los usuarios registrados ingresar al sistema.
