@@ -60,6 +60,11 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 
 ***
 
+# Diagrama de arquitectura
+<img width="895" alt="Screen Shot 2022-02-22 at 12 47 06 AM" src="https://user-images.githubusercontent.com/53226947/155070820-e128c24a-c133-47de-9dc8-e37a0026e347.png">
+
+***
+
 # Tipos de pruebas a ejecutar
 
 | Pruebas unitarias | Se evaluaran las funciones de la aplicación de manera individual en distintos casos |
