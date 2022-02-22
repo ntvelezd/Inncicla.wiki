@@ -21,7 +21,10 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 ***
 
 # Análisis de riesgos
-<img width="667" alt="Screen Shot 2022-02-21 at 11 48 43 PM" src="https://user-images.githubusercontent.com/53226947/155064977-104dfb68-3dd5-4490-ada2-f7bb24035e2e.png">
+| Riesgo | Probabilidad | Impacto  | Mitigación |
+| ------------- | ------------- | ------------- | ------------- |
+|Atraso en la entrega de las pruebas de un incremento debido a la entrega tardía por parte del equipo de desarrollo.| Media  | Alto  | Planes de contingencia |
+| Atraso en la entrega debido a complicaciones al implementar nuevas tecnologías por primera vez al momento del desarrollo  | Alta  | Alto  | Buscar apoyo con el asesor técnico  |
 
 ***
 
