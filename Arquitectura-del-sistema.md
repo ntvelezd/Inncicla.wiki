@@ -28,7 +28,7 @@ El Sistema a desarrollar es un aplicativo llamado Inncicla, que permita a los ha
 - Sistema de gestión de usuarios: es el encargado de obtener datos de usuario, buscarlos en el gestor de bases de datos y editar los campos necesarios.
 - Sistema de gestión de datos: Es el encargado de obtener elementos de la base de datos, ingresar elementos a la base de datos y modificar elementos en la base de datos.
 - Sistema de procesamiento: es el encargado del funcionamiento correcto de la aplicación, donde se gestiona el sistema de notificaciones de alerta y la implementación de la API de maps.
-- API Maps: Es la API que se implementara para usar como mapa de medellín.
+- API Maps: Es la API que se implementara para usar como mapa de Medellín.
 
 ## 3. Dimensión del sistema:
 ### Requisitos no funcionales:
