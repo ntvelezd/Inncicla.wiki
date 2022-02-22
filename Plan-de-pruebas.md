@@ -23,15 +23,10 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 # Análisis de riesgos
 | Riesgo | Probabilidad | Impacto  | Mitigación |
 | ------------- | ------------- | ------------- | ------------- |
-
 |Atraso en la entrega de las pruebas de un incremento debido a la entrega tardía por parte del equipo de desarrollo.| Media  | Alto  | Planes de contingencia |
-
 | Atraso en la entrega debido a complicaciones al implementar nuevas tecnologías por primera vez al momento del desarrollo  | Alta  | Alto  | Buscar apoyo con el asesor técnico  |
-
 | Complicaciones al momento de escalar la aplicación web a una app móvil debido a características que no sean responsiva en el front. | Baja | Medio | Implementar plantillas que sean responsivas por defecto |
-
 | Complicaciones en las migraciones debido a datos especiales que no habían sido contemplados previamente. | Media | Medio | Analizar el archivo de la migración para evitar el error|
-
 | Irregularidades en los entornos locales de cada desarrollador que causen dificultados al momento de clonar el proyecto en distintas maquinas. | Media | Bajo | Conocer las especificación de cada entorno y sistema operativo|
 
 
