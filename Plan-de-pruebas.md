@@ -56,4 +56,22 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 | Implementar menu principal | 3 |
 | Implementar menu principal admin | 2 |
 | Visualizar usuarios registrados  | 1 |
-| Total horas | 19 |
+| **Total horas** | 19 |
+
+***
+
+# Tipos de pruebas a ejecutar
+
+| Pruebas unitarias | Se evaluaran las funciones de la aplicación de manera individual en distintos casos |
+| Pruebas de integración | Lugo de verificar que se [uede crear correctamente un usuario se probara cómo con esas credenciales ya creadas se puede ingresar a la pagina. Son las encargadas de verificar el funcionamiento de la aplicación como un solo sistema |
+| Pruebas de Humo | Para verificar que todo el entorno de desarrollo y despliegue se encuentre correctamente implementado |
+| Pruebas de aceptación | Se haranpara verificar que todas las funcionalidades de la pagina cumplen con las necesidades del cliente y can a corte a los criterios de aceptación de la historia de usuario |
+| Pruebas de regresión | Luego de verificar que las funciones cumplen lo planeado se trataran de encontrar bugs o errores en casos especiales |
+
+***
+
+# Precondiciones
+* Se debe contar el con entorno virtual configurado y con los lenguajes de programación instalado al igual que con el gestor de bases de datos.
+* Tener la base de datos y a su vez ponerla a disposición en las Settings del proyecto.
+* Tener el gestor de dependencias instalado para el framework que se usará.
+* Disponibilidad de todo el equipo al momento del despliegue.
