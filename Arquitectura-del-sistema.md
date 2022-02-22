@@ -21,6 +21,15 @@ El Sistema a desarrollar es un aplicativo llamado Inncicla, que permita a los ha
 - RF11 El sistema debe detectar si un usuario es administrador y dirigirlo a la sección correspondiente.
 - RD12 El sistema debe permitir al administrador crear, editar y eliminar usuarios y administradores.
 
+## 2. Descripción de componentes: 
+- Usuario: El Usuario se conecta a la aplicación a través de un dispositivo.
+- Sistema de presentación: Es el encargado de la interacción con el usuario. Acá se encuentra la interfaz de login, de registro, la interfaz de notificaciones, y el panel de administrador.
+- Sistema de control de acceso: Es el encargado de hacer la validación de usuarios. 
+- Sistema de gestión de usuarios: es el encargado de obtener datos de usuario, buscarlos en el gestor de bases de datos y editar los campos necesarios.
+- Sistema de gestión de datos: Es el encargado de obtener elementos de la base de datos, ingresar elementos a la base de datos y modificar elementos en la base de datos.
+- Sistema de procesamiento: es el encargado del funcionamiento correcto de la aplicación, donde se gestiona el sistema de notificaciones de alerta y la implementación de la API de maps.
+- API Maps: Es la API que se implementara para usar como mapa de medellín.
+
 ## 3. Dimensión del sistema:
 ### Requisitos no funcionales:
 - RNF01 El sistema debe estar disponible a toda hora y todos los días.
