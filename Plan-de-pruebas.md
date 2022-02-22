@@ -50,5 +50,10 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 | --- | --- |
 | Crear cuenta | 3 |
 | Implementar login | 3 |
-
-
+| Editar usuario | 1 |
+| CRUD de usuarios como admin | 4 |
+| Generar diseño grafico | 2 |
+| Implementar menu principal | 3 |
+| Implementar menu principal admin | 2 |
+| Visualizar usuarios registrados  | 1 |
+| Total horas | 19 |
