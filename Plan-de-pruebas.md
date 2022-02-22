@@ -20,8 +20,14 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 
 ***
 
-#Análisis de riesgos
-<img width="1305" alt="Screen Shot 2022-02-21 at 11 29 37 PM" src="https://user-images.githubusercontent.com/53226947/155063363-5aea717d-3c2e-416d-937e-8949f0bb3aa9.png">
+# Análisis de riesgos
+<img width="667" alt="Screen Shot 2022-02-21 at 11 48 43 PM" src="https://user-images.githubusercontent.com/53226947/155064977-104dfb68-3dd5-4490-ada2-f7bb24035e2e.png">
+
+***
+
+# Alcance y estrategia
+<img width="892" alt="Screen Shot 2022-02-22 at 12 00 20 AM" src="https://user-images.githubusercontent.com/53226947/155066074-0d54a53e-980d-44c2-b4b3-e6a9f1a38c9b.png">
+
 
 
 
