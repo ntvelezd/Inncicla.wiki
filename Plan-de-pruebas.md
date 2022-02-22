@@ -33,8 +33,22 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 ***
 
 # Alcance y estrategia
-<img width="892" alt="Screen Shot 2022-02-22 at 12 00 20 AM" src="https://user-images.githubusercontent.com/53226947/155066074-0d54a53e-980d-44c2-b4b3-e6a9f1a38c9b.png">
 
+| Alcance | Estrategia |
+| --- | --- |
+| Se probará la creación de un usuario y que este quede almacenado en la base de datos. | Se llenará el formulario de inscripción dos veces, con información de una persona en estado de discapacidad y otra que no. Para luego verificar si las vistas al iniciar sesión con consistentes con la necesidades del usuario demostrando que el atributo fue guardado en base de datos. |
+| Se probará la eficiencia al dar direcciones usando el mapa de la API de Google. | Se ingresaran distintas direcciones a las cuales la aplicación debe sugerir una ruta sin llevar a la persona por vías muy congestionadas o de trafico a alta velocidad que pueda llegar a atentar contra la seguridad del usuario |
+| En caso de accidente la aplicacion debe notificar a la persona guardada como contacto de emergencia | Se le harán varios test al celular de la persona para reconocer si es capaz de detectar caidad o a su vez de seguir la ruta de la persona por si se comienza a alejar mas de lo normal de esta dando un indicio de que esta perdida. La aplicacion debe repsponder enviando un mensaje al contacto de emergia para que chekee a la persona y en la pantalla del celular del usuario debe aparecer toda la informacion de este en caso de que una persona pueda socorrerlo. |
+| El usuario puede cambiar la informacion de contacto y su persona de confianza en caso de emergencia | Se creará una cuenta para luego editar el numero y el correo del contacto de emegia para luego verificar si el envio de la notificación llega a la persona indicada |
+| La aplicacion debe diferenciar los tipos de usuario de manera atomatica y respondir con la vista a las necesidades de cada uno | Se registrarán tres cuentas, un administrador, un discapacidado y un usuario sin discapacidad para luego iniciar sesion con sus credenciales y verificar si la pagina retorna la vista correspondiente a cada uno. |
 
+***
+
+# Estimación proyecto
+
+| Actividad | Horas estimadas |
+| --- | --- |
+| Crear cuenta | 3 |
+| Implementar login | 3 |
 
 
