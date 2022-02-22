@@ -18,4 +18,21 @@ El Sistema a desarrollar es un aplicativo llamado Inncicla, que permita a los ha
 - RF08 El sistema debe mostrar un mapa con las estaciones de bicicletas de Encicla.
 - RF09 El sistema debe mostrar en el mapa la ruta hasta la estación que se ponga como destino.
 - RF10 El sistema debe mostrar una notificación en la pantalla de inicio del usuario con información relevante en caso de un accidente.
+- RF11 El sistema debe detectar si un usuario es administrador y dirigirlo a la sección correspondiente.
+- RD12 El sistema debe permitir al administrador crear, editar y eliminar usuarios y administradores.
 
+## 3. Dimensión del sistema:
+### Requisitos no funcionales:
+- RNF01 El sistema debe estar disponible a toda hora y todos los días.
+- RNF02 El sistema debe soportar el uso de toda el área metropolitana (4 millones aprox.).
+- RNF03 Las acciones del sistema deben responder en máximo 3 segundos.
+- RNF04 Los datos deben ser actualizados en la base de datos después de ser modificados en el sistema.
+- RNF05 El sistema debe mostrar mensajes error cuando se realizan acciones fuera del uso regular.
+## 4. Otros requisitos no funcionales:
+- RNF06 El sistema debe usar un código de colores acorde a la marca Encicla.
+- RNF07 La sección para discapacitados debe tener letra grande y comprensible.
+- RNF08 La sección para discapacitados debe tener colores y símbolos que ayuden a la comprensión del sistema.
+- RNF09 El sistema debe garantizar que la experiencia de usuario sea sencilla e intuitiva.
+## 6. Tentativa de diagrama de componentes:
+![DiagramaDeComponentesInncicla](https://user-images.githubusercontent.com/71339584/155048944-9eb5bfcd-f5e8-479e-859c-d79da85c3678.jpg)
+"esto es solo una tentativa, puede ser modificada más adelante"
