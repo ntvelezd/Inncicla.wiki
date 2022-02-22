@@ -67,6 +67,8 @@ El sistema Encicla presta el servicio a los ciudadanos del área metropolitana d
 
 # Tipos de pruebas a ejecutar
 
+| Tipo de prueba | Justificación |
+| --- | --- |
 | Pruebas unitarias | Se evaluaran las funciones de la aplicación de manera individual en distintos casos |
 | Pruebas de integración | Lugo de verificar que se [uede crear correctamente un usuario se probara cómo con esas credenciales ya creadas se puede ingresar a la pagina. Son las encargadas de verificar el funcionamiento de la aplicación como un solo sistema |
 | Pruebas de Humo | Para verificar que todo el entorno de desarrollo y despliegue se encuentre correctamente implementado |
